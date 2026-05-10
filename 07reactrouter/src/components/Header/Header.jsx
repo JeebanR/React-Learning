@@ -62,7 +62,7 @@ export default function Header() {
                   Contact
                 </NavLink>
               </li>
-                            <li>
+              <li>
                 <NavLink
                   to="/github"
                   className={({ isActive }) =>
